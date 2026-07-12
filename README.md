@@ -1,2 +1,2 @@
-# 12222
-proje 
+# bu discord botu belirlenen bir komutu yazdığımız zaman kodun bize verdiği erişimleri sağlayacagiz.
+
